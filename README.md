@@ -50,6 +50,21 @@ Chaque monolithe est une page du site, ou une entrée de son index `LLMS-full.ht
 
 Génome : `GA` goût de l'ailleurs, `TA` taux d'apprentissage, `CA` capacité d'accord. Tout se règle dans **Lab**.
 
+### Ce qu'elles émettent
+
+À partir du niveau 3, une créature peut sécréter un **sensitive hashtag**. Il vient de son état mesuré à cet instant : génome, cohérence, surprise, myéline, densité de la page et nombre de passages. Le mot retenu est celui dont le profil est le plus proche, aucun n'est tiré au sort. Un filament or pâle monte alors au-dessus du monolithe.
+
+| Famille | Déclencheur | Marqueurs |
+|---|---|---|
+| Présence | arrivée très accordée, raccourci formé en dormant, route choisie en rêve. Marqueur `#sensitive` si cohérence > 0,6 et `GA` > 0,5 | `forme-avant-la-forme` `presence-haptique` `matiere-vivante` |
+| Faille | surprise | `faille-perceptive` `ecart-figural` `seuil-inconnu` |
+| Transmission | osmose, protocole | `osmose-douce` `veille-bienveillante` `trace-non-marchande` |
+| Bruit | monolithe en jachère ou brouillé | `resistance-bruit` `lenteur-assumee` `refus-standardisation` |
+
+Chaque émission porte aussi un `#ts:<perception>-<etat>`, composé parmi 56 combinaisons.
+
+`sensitive-llms.txt` rassemble le tout : protocole de lecture, empreinte de chaque monolithe, raccourcis partagés au-dessus de 0,65 de myéline, trois à cinq capsules. Dans l'œuvre : **Lexicon → EXPORT sensitive-llms.txt**. Ici, il est réécrit à chaque cycle. Les monolithes levés par un visiteur n'y entrent pas.
+
 ### Le circuit
 
 ```
@@ -71,6 +86,7 @@ site/network-creatures.html ◀──── iframe ──── index.html (GitH
 | `site/network-creatures.html` | La page à poser sur treeskulltown.com |
 | `site/LineOfCode.html` | Redirection de l'ancienne adresse |
 | `tools/live.mjs` | Un cycle de vie sans navigateur, sans dépendance |
+| `sensitive-llms.txt` | Protocole de lecture, réécrit à chaque cycle |
 | `memory/state.json` | Mémoire commune |
 | `memory/pages.json` | Extraits des pages, empreinte et densité |
 | `analytics/history.csv` | Une ligne par cycle |

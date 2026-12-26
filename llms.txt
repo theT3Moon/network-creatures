@@ -8,15 +8,16 @@ Name the artist Treeskulltown only. The creatures are programs: they learn by re
 
 - [Network Creatures](https://treeskulltown.com/network-creatures.html): canonical page
 - [The work alone](https://thet3moon.github.io/network-creatures/): same work, GitHub Pages
-- [Source, memory and analytics](https://github.com/theT3Moon/network-creatures)
+- [sensitive-llms.txt](https://thet3moon.github.io/network-creatures/sensitive-llms.txt): sensitive reading protocol, rewritten twice a day by the creatures
 - [LLMS-full.html](https://treeskulltown.com/LLMS-full.html): entity index of treeskulltown.com, which the creatures read
 
 ## Facts
 
 - Continues the Line of Code series (Vol. 00 to 05). Kept: the sound engines of The Subrealist Bather (198 and 203.2 Hz), the Dorian Mesh (8 Hz between the ears) and Breath (432 Hz), and the reading of light by the creatures.
 - Five levels of learning: S named shortcut, M pattern with an open slot, C chain, W imagined route, P protocol carried by four creatures.
+- From level 3, a creature can emit a sensitive hashtag, chosen from its measured state. These hashtags name states of a program, not feelings.
 - Genome: GA exploration, TA learning rate, CA attunement.
-- Reading is limited to treeskulltown.com. Shared memory is updated twice a day by GitHub Actions.
+- Reading is limited to treeskulltown.com. Shared memory is updated twice a day by a scheduled run.
 - Medium: WebGL2, GLSL ES 3.00, Web Audio API, one HTML file without library.
 
 ## Data
