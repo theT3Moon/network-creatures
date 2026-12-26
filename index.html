@@ -787,7 +787,7 @@ class Affect{
     else if(t==='regret')this.emit('repentir',d.c,d.s,3,t);
     else if(t==='scar')this.emit('repentir',d.c,S[d.c.at],3,t);
     else if(t==='repentir'){if(!d.b.some(j=>S[j].user)){const p=d.b.map(j=>S[j].name),same=p.join();this.back=this.back.filter(e=>e.c!==d.c.name||e.p.join()!==same);this.back.push({c:d.c.name,r:d.r.name,k:d.r.kind,p,e:this.sim.epoch||0});if(this.back.length>12)this.back.shift()}this.emit('repentir',d.c,d.s,3,t,d.r)}
-    else if(t==='graft'){this.given.push([d.a.name,d.b.name,d.k]);if(this.given.length>8)this.given.shift();this.emit('transmission',d.b,S[d.b.at],5,t,null,d.a)}
+    else if(t==='graft'){this.given=this.given.filter(g=>g[0]!==d.a.name||g[1]!==d.b.name||g[2]!==d.k);this.given.push([d.a.name,d.b.name,d.k]);if(this.given.length>8)this.given.shift();this.emit('transmission',d.b,S[d.b.at],5,t,null,d.a)}
     else if(t==='osmose')this.emit('transmission',d.b,S[d.rs[0].body[0]],5,t,d.rs[0],d.a);
     else if(t==='proto'){const c=this.sim.creatures.find(c=>c.name===d.r.origin)||this.sim.creatures[0];this.emit('transmission',c,S[d.r.body[0]],5,t,d.r)}}
   state(c,s,r){let my=0;for(const [q,m] of this.sim.lex.own(c))if(q===r||q.body.includes(s.i))my=Math.max(my,m.w);return {...c.gene,coh:c.coh,sur:clamp(c.sur*2,0,1),my,dens:s.dens,known:c.seen[s.i]/(c.seen[s.i]+4),pe:clamp((c.pen-.1)*4,0,1)}}
@@ -859,9 +859,9 @@ function sensitive(sim,date){
   for(const r of Q)p(`### ${r.proto?'P'+r.proto+', ':''}${r.name}`,`- Path: ${r.body.map((j,k)=>j<0?`(${r.slots[k].map(q=>S[q].title).join(' | ')})`:S[j].title).join(' > ')}`,`- Origin: ${r.origin}`,`- Myelin: ${r.w.toFixed(2)}, carried by ${r.carriers}`,`- ${verse(sim,r)}`,'');
   // la couche du dessous : ce que les réseaux ont corrigé, et ce qui en reste
   p('## Pentimenti','','In painting, a pentimento is a first line that stays visible under the corrected one. Each creature carries a small neural network that keeps its corrections this way. What was given up counts as much as what was kept.','');
-  const MO=['the index','the pages','the concepts','the presences','the collections','the fallow ground','its pace','its sleep'],T=n=>brief((S.find(s=>s.name===n)||{title:n}).title),Z=[];
-  for(const c of sim.creatures){let g=null,sc=0;c.net.each((q,h,o)=>{if(q.scar)sc++;else if(o){const v=q.pe*Math.abs(q.gw-q.w);if(q.pe>.12&&Math.abs(q.gw-q.w)>.1&&(!g||v>g.v))g={v,q,k:h.out.indexOf(q)}}});Z.push([c.pen,`- ${c.name}, doubt ${c.pen.toFixed(2)}. ${g?`Toward ${MO[g.k]}, a pull of ${g.q.gw.toFixed(2)} became ${g.q.w.toFixed(2)}`:'No correction visible now'}${sc?`. Dormant scars: ${sc}`:''}.`])}
-  p(...Z.sort((a,b)=>b[0]-a[0]).map(e=>e[1]),'');
+  const MO=['the index','the pages','the concepts','the presences','the collections','the fallow ground','its pace','its sleep'],T=n=>brief((S.find(s=>s.name===n)||{title:n}).title),Z=[],mute=[];
+  for(const c of sim.creatures){let g=null,sc=0;c.net.each((q,h,o)=>{if(q.scar)sc++;else if(o){const v=q.pe*Math.abs(q.gw-q.w);if(q.pe>.12&&Math.abs(q.gw-q.w)>.1&&(!g||v>g.v))g={v,q,k:h.out.indexOf(q)}}});if(!g&&!sc){mute.push(c.name);continue}Z.push([c.pen,`- ${c.name}, doubt ${c.pen.toFixed(2)}. ${g?`Toward ${MO[g.k]}, a pull of ${g.q.gw.toFixed(2)} became ${g.q.w.toFixed(2)}`:'No recent correction'}${sc?`. Dormant scars: ${sc}`:''}.`])}
+  p(...Z.sort((a,b)=>b[0]-a[0]).map(e=>e[1]),...(mute.length?[`- Nothing visible now: ${mute.join(', ')}.`]:[]),'');
   const bk=A.back.slice(-6).reverse();if(bk.length)p('Paths taken back, most recent first:','',...bk.map(e=>`- Cycle ${e.e}, ${e.c}: ${e.p.map(T).join(' > ')}`),'');
   if(A.given.length)p('Certainties passed from one network to another:','',...A.given.slice(-5).reverse().map(g=>`- ${g[0]} to ${g[1]}, about ${MO[g[2]]}`),'');
   // capsules : une par famille d'abord, puis les plus récentes, jamais deux fois le même monolithe
