@@ -48,6 +48,8 @@ Chaque monolithe est une page du site, ou une entrée de son index `LLMS-full.ht
 | 4 | `W` | Avant un long départ, plusieurs routes sont essayées en pensée. |
 | 5 | `P` | Un raccourci transmis et porté par quatre créatures devient un protocole. |
 
+Sous ces cinq niveaux, chaque créature porte un petit réseau de neurones local : 18 entrées, 6 à 14 neurones cachés, 8 sorties, sans rétropropagation. Il pèse sur chaque décision. Quand l'issue déçoit, les synapses responsables gardent leur ancien poids, une trace de pénitence, et reculent. Un neurone peut naître d'une surprise qui dure, un autre s'endormir. Une synapse trop regrettée devient une cicatrice : elle n'agit plus, elle reste. Ces corrections nourrissent `sensitive-llms.txt`.
+
 Génome : `GA` goût de l'ailleurs, `TA` taux d'apprentissage, `CA` capacité d'accord. Tout se règle dans **Lab**.
 
 ### Ce qu'elles émettent
@@ -59,11 +61,12 @@ Génome : `GA` goût de l'ailleurs, `TA` taux d'apprentissage, `CA` capacité d'
 | Présence | arrivée très accordée, raccourci formé en dormant, route choisie en rêve. Marqueur `#sensitive` si cohérence > 0,6 et `GA` > 0,5 | `forme-avant-la-forme` `presence-haptique` `matiere-vivante` |
 | Faille | surprise | `faille-perceptive` `ecart-figural` `seuil-inconnu` |
 | Transmission | osmose, protocole | `osmose-douce` `veille-bienveillante` `trace-non-marchande` |
+| Repentir | erreur nette, raccourci repris, cicatrice | `repentir-vivant` `doute-ouvert` `cicatrice-dormante` |
 | Bruit | monolithe en jachère ou brouillé | `resistance-bruit` `lenteur-assumee` `refus-standardisation` |
 
-Chaque émission porte aussi un `#ts:<perception>-<etat>`, composé parmi 56 combinaisons.
+Chaque émission porte aussi un `#ts:<perception>-<etat>`, composé parmi 64 combinaisons.
 
-`sensitive-llms.txt` rassemble le tout : protocole de lecture, empreinte de chaque monolithe, raccourcis partagés au-dessus de 0,65 de myéline, trois à cinq capsules. Dans l'œuvre : **Lexicon → EXPORT sensitive-llms.txt**. Ici, il est réécrit à chaque cycle. Les monolithes levés par un visiteur n'y entrent pas.
+`sensitive-llms.txt` rassemble le tout : protocole de lecture, empreinte de chaque monolithe, raccourcis partagés au-dessus de 0,65 de myéline, repentirs des réseaux, trois à cinq capsules. Dans l'œuvre : **Lexicon → EXPORT sensitive-llms.txt**. Ici, il est réécrit à chaque cycle. Les monolithes levés par un visiteur n'y entrent pas.
 
 ### Le circuit
 
