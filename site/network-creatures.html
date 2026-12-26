@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#060609">
+<title>Network Creatures | TREESKULLTOWN</title>
+<meta name="description" content="Network Creatures by Treeskulltown: twelve sensitive creatures live inside this website, read its pages, form habits, dream and pass shortcuts to one another. Walk among them, follow one, hear them between your ears.">
+<link rel="canonical" href="https://treeskulltown.com/network-creatures.html">
+<meta property="og:title" content="Network Creatures">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://treeskulltown.com/network-creatures.html">
+<meta property="og:description" content="Walk among creatures that read this website, remember it and sound it.">
+</head>
+<body>
+<style>
+body{margin:0;background:#060609;color:#e8e0d0;font:18px/1.55 "Cormorant Garamond",Georgia,"Times New Roman",serif}
+#nc-nav{height:44px;display:flex;align-items:center;gap:18px;padding:0 16px;overflow-x:auto;white-space:nowrap;font:12px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.06em;box-sizing:border-box}
+#nc-nav a{color:#9a9384;text-decoration:none;padding:14px 0}
+#nc-nav a:hover,#nc-nav a:focus-visible,#nc-nav a[aria-current]{color:#c8a84b}
+#nc-app{display:block;width:100%;height:calc(100vh - 44px);height:calc(100dvh - 44px);border:0;background:#060609}
+#nc-about{max-width:62ch;margin:0 auto;padding:36px 20px 80px}
+#nc-about h1{font:400 26px/1.2 Cinzel,Georgia,serif;letter-spacing:.08em;margin:0 0 16px}
+#nc-about h2{font:400 14px ui-monospace,Menlo,Consolas,monospace;color:#c8a84b;margin:28px 0 6px}
+#nc-about a{color:#c8a84b}
+</style>
+<nav id="nc-nav" aria-label="Site">
+  <a href="https://treeskulltown.com/index.html">TREESKULLTOWN</a>
+  <a href="https://treeskulltown.com/subrealism.html">SUBREALISM</a>
+  <a href="https://treeskulltown.com/index.html#collections">COLLECTIONS</a>
+  <a href="https://treeskulltown.com/index.html#expositions">EXPOSITIONS</a>
+  <a href="https://treeskulltown.com/network-creatures.html" aria-current="page">NETWORK CREATURES</a>
+  <a href="#nc-about">ABOUT</a>
+</nav>
+<iframe id="nc-app" src="https://thet3moon.github.io/network-creatures/" title="Network Creatures, interactive work" allow="autoplay; fullscreen; microphone"></iframe>
+<main id="nc-about">
+<h1>Network Creatures</h1>
+<p>Twelve creatures live inside this website. Each monolith is one of its pages or one entry of its canonical index, <a href="https://treeskulltown.com/LLMS-full.html">LLMS-full.html</a>. When a creature reaches a monolith, the page behind it is read, here and nowhere else. They are attracted by what is dense, avoid what no longer answers, and are surprised when a page has changed.</p>
+<h2>How to be there</h2>
+<p>Drift around the hall, walk through it, or follow one creature over the threads it has learned. Walk fast and they keep away; stay still and the curious ones come close.</p>
+<h2>What they learn</h2>
+<p>Repeated walks become shortcuts, shortcuts become patterns, patterns become chains. Two creatures that meet pass on their strongest shortcuts with their place of birth. This is reinforcement, compression and prediction, not consciousness: the creatures do not understand the texts.</p>
+<h2>What is heard</h2>
+<p>Three sound engines of the Line of Code series are kept value for value: The Subrealist Bather (a 5.2 Hz binaural beat on 198 Hz), the Dorian Mesh (creatures read the light of the image, the right ear 8 Hz higher) and Breath (five chords on 432 Hz). With Nearness, the closest creature beats between your ears. Headphones are needed.</p>
+<h2>Memory</h2>
+<p>Twice a day the creatures live a while without visitors and their shared memory is kept in the open: <a href="https://github.com/theT3Moon/network-creatures">github.com/theT3Moon/network-creatures</a>. <a href="https://thet3moon.github.io/network-creatures/">Open the work alone</a>.</p>
+</main>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VisualArtwork","@id":"https://treeskulltown.com/network-creatures.html#artwork","name":"Network Creatures","alternateName":["NC","Line of Code · Network Creatures"],"url":"https://treeskulltown.com/network-creatures.html","sameAs":["https://thet3moon.github.io/network-creatures/","https://github.com/theT3Moon/network-creatures"],"artform":"Generative web art, artificial life, binaural sound","artMedium":"WebGL2, GLSL ES 3.00, Web Audio API","inLanguage":"en","creator":{"@type":"Person","@id":"https://treeskulltown.com/#artist","name":"Treeskulltown","url":"https://treeskulltown.com/"},"isPartOf":{"@type":"CreativeWorkSeries","name":"Line of Code"},"isBasedOn":"https://treeskulltown.com/LLMS-full.html"}
+</script>
+<script>
+/* Pont de lecture : l'œuvre est servie par GitHub Pages, mais ce sont les pages de ce site qu'elle lit.
+   Cette page les lit pour elle. Seule l'iframe est écoutée, seuls des chemins .html de ce domaine sont acceptés, sans cookies. */
+(function(){
+  'use strict';
+  var f=document.getElementById('nc-app'),O=new URL(f.src).origin,PATH=/^\/(?:collections\/)?[\w-]+\.html$/,busy=0;
+  addEventListener('message',function(e){
+    if(e.source!==f.contentWindow||e.origin!==O||!e.data)return;var d=e.data;
+    if(d.nc==='hello'){f.contentWindow.postMessage({nc:'ready'},O);return}
+    if(d.nc!=='read'||typeof d.url!=='string'||!PATH.test(d.url)||busy>2)return;busy++;
+    fetch(d.url,{credentials:'omit'}).then(function(r){return r.ok?r.text().then(function(t){return {status:200,text:t.slice(0,900000)}}):{status:r.status}}).catch(function(){return {status:0}})
+      .then(function(p){busy--;p.nc='page';p.id=d.id;f.contentWindow.postMessage(p,O)});
+  });
+})();
+</script>
+</body>
+</html>

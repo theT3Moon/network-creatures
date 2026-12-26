@@ -1,0 +1,2 @@
+date,epoch,t,surprise,coherence,confidence,S,M,C,P,level,inherited,compression,reads,pages_read,pages_gone,pages_unreachable,pages_changed,osmoses,rollbacks,surprises
+2026-12-26T09:17:15.783Z,1,1800,0.134,0.53,0.856,58,13,24,2,4.42,10,0.233,2067,0,0,0,0,18,0,30

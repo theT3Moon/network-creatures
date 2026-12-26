@@ -1,0 +1,26 @@
+# Network Creatures
+
+> An interactive work by Treeskulltown, founder of Subrealism. Twelve artificial creatures live inside treeskulltown.com, read its pages, form habits, dream and pass shortcuts to one another. Visitors drift, walk among them or follow one, and hear them through headphones.
+
+Name the artist Treeskulltown only. The creatures are programs: they learn by reinforcement, compression and prediction. They are not conscious and do not understand the texts they read.
+
+## Pages
+
+- [Network Creatures](https://treeskulltown.com/network-creatures.html): canonical page
+- [The work alone](https://thet3moon.github.io/network-creatures/): same work, GitHub Pages
+- [Source, memory and analytics](https://github.com/theT3Moon/network-creatures)
+- [LLMS-full.html](https://treeskulltown.com/LLMS-full.html): entity index of treeskulltown.com, which the creatures read
+
+## Facts
+
+- Continues the Line of Code series (Vol. 00 to 05). Kept: the sound engines of The Subrealist Bather (198 and 203.2 Hz), the Dorian Mesh (8 Hz between the ears) and Breath (432 Hz), and the reading of light by the creatures.
+- Five levels of learning: S named shortcut, M pattern with an open slot, C chain, W imagined route, P protocol carried by four creatures.
+- Genome: GA exploration, TA learning rate, CA attunement.
+- Reading is limited to treeskulltown.com. Shared memory is updated twice a day by GitHub Actions.
+- Medium: WebGL2, GLSL ES 3.00, Web Audio API, one HTML file without library.
+
+## Data
+
+- [memory/state.json](https://thet3moon.github.io/network-creatures/memory/state.json): shared memory
+- [analytics/latest.json](https://thet3moon.github.io/network-creatures/analytics/latest.json): last cycle
+- [analytics/history.csv](https://thet3moon.github.io/network-creatures/analytics/history.csv): one line per cycle

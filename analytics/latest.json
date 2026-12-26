@@ -1,0 +1,496 @@
+{
+ "date": "2026-12-26T09:17:15.783Z",
+ "epoch": 1,
+ "t": 1800,
+ "surprise": 0.134,
+ "coherence": 0.53,
+ "confidence": 0.856,
+ "S": 58,
+ "M": 13,
+ "C": 24,
+ "P": 2,
+ "level": 4.42,
+ "inherited": 10,
+ "compression": 0.233,
+ "reads": 2067,
+ "pages_read": 0,
+ "pages_gone": 0,
+ "pages_unreachable": 0,
+ "pages_changed": 0,
+ "osmoses": 18,
+ "rollbacks": 0,
+ "surprises": 30,
+ "gone": [],
+ "unreachable": [],
+ "changed": [],
+ "creatures": [
+  {
+   "name": "KAI",
+   "level": 5,
+   "genome": {
+    "GA": 0.526265217224136,
+    "TA": 0.6455356562510133,
+    "CA": 0.9141468473244458
+   },
+   "coherence": 0,
+   "surprise": 0.052,
+   "skills": 10,
+   "inherited": 3,
+   "dreams": 12,
+   "rollbacks": 0
+  },
+  {
+   "name": "ORU",
+   "level": 5,
+   "genome": {
+    "GA": 0.30129244015552104,
+    "TA": 0.20173249463550746,
+    "CA": 0.5243580446112901
+   },
+   "coherence": 0.419,
+   "surprise": 0.117,
+   "skills": 13,
+   "inherited": 0,
+   "dreams": 16,
+   "rollbacks": 0
+  },
+  {
+   "name": "NEV",
+   "level": 5,
+   "genome": {
+    "GA": 0.2590721233282238,
+    "TA": 0.21420249110087752,
+    "CA": 0.2491463723126799
+   },
+   "coherence": 0.657,
+   "surprise": 0.182,
+   "skills": 9,
+   "inherited": 2,
+   "dreams": 6,
+   "rollbacks": 0
+  },
+  {
+   "name": "SIL",
+   "level": 4,
+   "genome": {
+    "GA": 0.5561349333729595,
+    "TA": 0.4688892944250256,
+    "CA": 0.5305061093531549
+   },
+   "coherence": 0.57,
+   "surprise": 0.16,
+   "skills": 6,
+   "inherited": 1,
+   "dreams": 19,
+   "rollbacks": 0
+  },
+  {
+   "name": "TAM",
+   "level": 4,
+   "genome": {
+    "GA": 0.45396803435869515,
+    "TA": 0.8490284944418818,
+    "CA": 0.004398555727675557
+   },
+   "coherence": 0.603,
+   "surprise": 0.169,
+   "skills": 12,
+   "inherited": 0,
+   "dreams": 15,
+   "rollbacks": 0
+  },
+  {
+   "name": "IDO",
+   "level": 4,
+   "genome": {
+    "GA": 0.8876834961120039,
+    "TA": 0.3056499359663576,
+    "CA": 0.8980478411540389
+   },
+   "coherence": 0.51,
+   "surprise": 0.103,
+   "skills": 12,
+   "inherited": 0,
+   "dreams": 17,
+   "rollbacks": 0
+  },
+  {
+   "name": "VEY",
+   "level": 5,
+   "genome": {
+    "GA": 0.904197565978393,
+    "TA": 0.378602102631703,
+    "CA": 0.4730469819623977
+   },
+   "coherence": 0.798,
+   "surprise": 0.266,
+   "skills": 9,
+   "inherited": 2,
+   "dreams": 13,
+   "rollbacks": 0
+  },
+  {
+   "name": "LUN",
+   "level": 4,
+   "genome": {
+    "GA": 0.800113134086132,
+    "TA": 0.7707595801912248,
+    "CA": 0.8880051004234701
+   },
+   "coherence": 0.94,
+   "surprise": 0.239,
+   "skills": 8,
+   "inherited": 0,
+   "dreams": 5,
+   "rollbacks": 0
+  },
+  {
+   "name": "ASH",
+   "level": 4,
+   "genome": {
+    "GA": 0.09529009740799665,
+    "TA": 0.7998946295119822,
+    "CA": 0.3722152803093195
+   },
+   "coherence": 0.089,
+   "surprise": 0.003,
+   "skills": 6,
+   "inherited": 0,
+   "dreams": 11,
+   "rollbacks": 0
+  },
+  {
+   "name": "MIR",
+   "level": 4,
+   "genome": {
+    "GA": 0.4390676557086408,
+    "TA": 0.08017560699954629,
+    "CA": 0.3169721507001668
+   },
+   "coherence": 0.376,
+   "surprise": 0.116,
+   "skills": 6,
+   "inherited": 1,
+   "dreams": 11,
+   "rollbacks": 0
+  },
+  {
+   "name": "ZEL",
+   "level": 5,
+   "genome": {
+    "GA": 0.7016087989322841,
+    "TA": 0.036539032123982906,
+    "CA": 0.21464437642134726
+   },
+   "coherence": 0.532,
+   "surprise": 0.104,
+   "skills": 9,
+   "inherited": 1,
+   "dreams": 16,
+   "rollbacks": 0
+  },
+  {
+   "name": "URN",
+   "level": 4,
+   "genome": {
+    "GA": 0.32609555358067155,
+    "TA": 0.5242158242035657,
+    "CA": 0.3425551485270262
+   },
+   "coherence": 0.864,
+   "surprise": 0.1,
+   "skills": 9,
+   "inherited": 0,
+   "dreams": 13,
+   "rollbacks": 0
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "C1",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.83,
+   "carriers": 2,
+   "origin": "ASH",
+   "route": [
+    "LLMS-full.html",
+    "Presence_03/fire",
+    "manifesto"
+   ]
+  },
+  {
+   "name": "C3",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.83,
+   "carriers": 3,
+   "origin": "ASH",
+   "route": [
+    "manifesto",
+    "LLMS-full.html",
+    "Presence_03/fire"
+   ]
+  },
+  {
+   "name": "C2",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.82,
+   "carriers": 1,
+   "origin": "ASH",
+   "route": [
+    "Presence_03/fire",
+    "manifesto",
+    "LLMS-full.html"
+   ]
+  },
+  {
+   "name": "C5",
+   "level": 5,
+   "protocol": 1,
+   "myelin": 0.77,
+   "carriers": 5,
+   "origin": "SIL",
+   "route": [
+    "Presence_04/spirit",
+    "Presence_02/oracle",
+    "painting-sensation"
+   ]
+  },
+  {
+   "name": "C25",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.71,
+   "carriers": 2,
+   "origin": "ORU",
+   "route": [
+    "painting-sensation",
+    "manifesto",
+    "#ProtoForm"
+   ]
+  },
+  {
+   "name": "C6",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.71,
+   "carriers": 2,
+   "origin": "SIL",
+   "route": [
+    "painting-sensation",
+    "Presence_04/spirit",
+    "Presence_02/oracle"
+   ]
+  },
+  {
+   "name": "C8",
+   "level": 5,
+   "protocol": 2,
+   "myelin": 0.71,
+   "carriers": 2,
+   "origin": "URN",
+   "route": [
+    "gouul",
+    "subrealism",
+    "Fackt"
+   ]
+  },
+  {
+   "name": "C16",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.7,
+   "carriers": 1,
+   "origin": "URN",
+   "route": [
+    "Fackt",
+    "gouul",
+    "subrealism",
+    "#HapticDiagram"
+   ]
+  },
+  {
+   "name": "C20",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.66,
+   "carriers": 1,
+   "origin": "ORU",
+   "route": [
+    "#ProtoForm",
+    "painting-sensation",
+    "manifesto"
+   ]
+  },
+  {
+   "name": "C26",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.65,
+   "carriers": 1,
+   "origin": "IDO",
+   "route": [
+    "disambiguation",
+    "LLMS-full.html",
+    "llms.html"
+   ]
+  },
+  {
+   "name": "S1",
+   "level": 1,
+   "protocol": null,
+   "myelin": 0.64,
+   "carriers": 2,
+   "origin": "ASH",
+   "route": [
+    "Presence_03/fire",
+    "LLMS-full.html",
+    "manifesto"
+   ]
+  },
+  {
+   "name": "C17",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.64,
+   "carriers": 1,
+   "origin": "TAM",
+   "route": [
+    "xanthopsia",
+    "disambiguation",
+    "gwop"
+   ]
+  },
+  {
+   "name": "C24",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.6,
+   "carriers": 1,
+   "origin": "TAM",
+   "route": [
+    "xanthopsia",
+    "LLMS-full.html",
+    "llms.html"
+   ]
+  },
+  {
+   "name": "C36",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.59,
+   "carriers": 1,
+   "origin": "TAM",
+   "route": [
+    "xanthopsia",
+    "LLMS-full.html",
+    "llms.html",
+    "disambiguation",
+    "gwop"
+   ]
+  },
+  {
+   "name": "C38",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.58,
+   "carriers": 1,
+   "origin": "ZEL",
+   "route": [
+    "LLMS-full.html",
+    "disambiguation",
+    "llms.html"
+   ]
+  },
+  {
+   "name": "C9",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.55,
+   "carriers": 1,
+   "origin": "IDO",
+   "route": [
+    "llms.html",
+    "disambiguation",
+    "LLMS-full.html",
+    "#HapticDiagram"
+   ]
+  },
+  {
+   "name": "S91",
+   "level": 1,
+   "protocol": null,
+   "myelin": 0.55,
+   "carriers": 1,
+   "origin": "MIR",
+   "route": [
+    "xanthopsia",
+    "manifesto",
+    "informations"
+   ]
+  },
+  {
+   "name": "C35",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.54,
+   "carriers": 1,
+   "origin": "MIR",
+   "route": [
+    "xanthopsia",
+    "informations",
+    "manifesto"
+   ]
+  },
+  {
+   "name": "S98",
+   "level": 1,
+   "protocol": null,
+   "myelin": 0.51,
+   "carriers": 1,
+   "origin": "MIR",
+   "route": [
+    "manifesto",
+    "informations",
+    "xanthopsia"
+   ]
+  },
+  {
+   "name": "S85",
+   "level": 1,
+   "protocol": null,
+   "myelin": 0.51,
+   "carriers": 1,
+   "origin": "MIR",
+   "route": [
+    "informations",
+    "xanthopsia",
+    "manifesto"
+   ]
+  }
+ ],
+ "journal": [
+  "S89 fades, nobody walks it",
+  "C29 fades, nobody walks it",
+  "KAI and VEY tune their habits",
+  "LUN sleeps and names S108",
+  "S99 fades, nobody walks it",
+  "URN passes C16 to ORU",
+  "C33 fades, nobody walks it",
+  "ZEL sleeps and names S109",
+  "ZEL composes C38, 2 links",
+  "S95 fades, nobody walks it",
+  "VEY sleeps and names S110",
+  "S56 fades, nobody walks it",
+  "S62 fades, nobody walks it",
+  "S92 fades, nobody walks it",
+  "IDO and ZEL tune their habits",
+  "ORU sleeps and names S111",
+  "ORU generalises M16",
+  "ORU composes C39, 2 links",
+  "M14 fades, nobody walks it",
+  "S64 fades, nobody walks it"
+ ]
+}
