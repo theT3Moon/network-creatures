@@ -1413,7 +1413,7 @@ const BASE=/\.github\.io$/.test(location.hostname)||LOCAL?'':`https://raw.github
    Origine vérifiée des deux côtés ; la porte n'accepte que des chemins .html de son domaine. */
 const Bridge={on:false,n:0,wait:new Map(),
   hello(){if(parent===window)return Promise.resolve(false);const good=o=>o===SITE||o==='https://www.treeskulltown.com'||LOCAL&&/^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(o);
-    return new Promise(ok=>{addEventListener('message',e=>{if(e.source!==parent||!good(e.origin)||!e.data)return;const d=e.data;if(d.nc==='ready'){this.on=true;this.o=e.origin;ok(true)}else if(d.nc==='page'&&this.wait.has(d.id)){this.wait.get(d.id)(d);this.wait.delete(d.id)}});
+    return new Promise(ok=>{addEventListener('message',e=>{if(e.source!==parent||!good(e.origin)||!e.data)return;const d=e.data;if(d.nc==='ready'){this.on=true;this.o=e.origin;ok(true)}else if(d.nc==='page'&&this.wait.has(d.id)){this.wait.get(d.id)(d);this.wait.delete(d.id)}else if(d.nc==='follow'&&this.follow)this.follow(String(d.name))});
       parent.postMessage({nc:'hello'},'*');setTimeout(()=>ok(this.on),1200)})},
   read(url){const id=++this.n;return new Promise(ok=>{this.wait.set(id,ok);parent.postMessage({nc:'read',id,url:url.split('#')[0]},this.o);setTimeout(()=>{if(this.wait.delete(id))ok({status:0})},15000)})}};
 const Store={key:'treeskulltown.networkcreatures.v1',
@@ -1720,6 +1720,8 @@ async function boot(){
   }
   addEventListener('pagehide',()=>{if(warm<=0)Store.save(sim)});document.addEventListener('visibilitychange',()=>{if(snd.ctx){if(document.hidden&&!snd.rec)snd.ctx.suspend();else if(!document.hidden)snd.ctx.resume()}});
   globalThis.NETWORKCREATURES={sim,cam,sel,K,snd,get renderer(){return R},get warm(){return warm},get observer(){return obs},get origin(){return origin},get source(){return source},get lead(){return lead},get kept(){return kept}};
+  // une fiche du site peut demander à suivre sa créature
+  Bridge.follow=n=>{const c=sim.creatures.find(c=>c.name===n);if(!c||warm>0)return;if(panel)close();setMode('follow',c.i)};
   requestAnimationFrame(loop);marks();say('Drag to turn, tap a creature to go with it',true);
 }
 boot().catch(e=>{console.error(e);document.body.classList.remove('live');$('#gl').hidden=true;$('#corpus').prepend(el('p','','The three-dimensional hall needs WebGL2, which is missing or refused here. This is the text of its pages.'))});

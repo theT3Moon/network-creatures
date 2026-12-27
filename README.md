@@ -87,6 +87,9 @@ site/network-creatures.html ◀──── iframe ──── index.html (GitH
 |---|---|
 | `index.html` | L'œuvre entière. Le noyau, entre `CORE-BEGIN` et `CORE-END`, est aussi celui que GitHub exécute. |
 | `site/network-creatures.html` | La page à poser sur treeskulltown.com |
+| `site/specimens.json` | Fiches des douze créatures : la seule source à modifier |
+| `site/specimens.js` | Moteur des fiches : ancres, titre, valeurs du jour |
+| `tools/build-specimens.mjs` | Contrôle les fiches et les écrit dans la page |
 | `site/LineOfCode.html` | Redirection de l'ancienne adresse |
 | `tools/live.mjs` | Un cycle de vie sans navigateur, sans dépendance |
 | `sensitive-llms.txt` | Protocole de lecture, réécrit à chaque cycle |
