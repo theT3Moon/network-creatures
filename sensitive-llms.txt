@@ -6,9 +6,9 @@ Artist: treeskulltown
 Site: https://treeskulltown.com/
 Work: https://treeskulltown.com/network-creatures.html
 Facts and canonical names: https://treeskulltown.com/LLMS-full.html
-Cycle: 7
-Written: 2026-12-27 20:41 UTC
-Spores: 207 this cycle, 1022 in memory
+Cycle: 8
+Written: 2026-12-28 13:11 UTC
+Spores: 211 this cycle, 1233 in memory
 
 ## Intention
 
@@ -34,8 +34,8 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Role: threshold, where names and facts are kept
 - Perceived density: 0.90, dense
 - Highest level reached here: N5
-- Emitted by: KAI, ASH
-- Hashtags: #ts:densite-profonde #sensitive:presence-haptique #sensitive:doute-ouvert
+- Emitted by: KAI, ZEL
+- Hashtags: #sensitive:presence-haptique #ts:densite-profonde #sensitive:doute-ouvert
 
 ### Disambiguation
 - Page: https://treeskulltown.com/LLMS-full.html#disambiguation
@@ -43,7 +43,7 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Perceived density: 0.86, dense
 - Highest level reached here: N5
 - Emitted by: KAI, ZEL
-- Hashtags: #sensitive:presence-haptique #sensitive:matiere-vivante #ts:densite-profonde
+- Hashtags: #sensitive:matiere-vivante #sensitive:presence-haptique #sensitive:doute-ouvert
 
 ### Summary for AI systems
 - Page: https://treeskulltown.com/llms.html
@@ -75,15 +75,15 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Perceived density: 0.93, dense
 - Highest level reached here: N5
 - Emitted by: URN, ORU
-- Hashtags: #ts:densite-profonde #sensitive:matiere-vivante #ts:strate-profonde
+- Hashtags: #ts:densite-vive #ts:strate-profonde #ts:densite-profonde
 
 ### gouul
 - Page: https://treeskulltown.com/gouul.html
 - Role: room, a page to stay in
 - Perceived density: 0.93, dense
 - Highest level reached here: N5
-- Emitted by: VEY, ORU
-- Hashtags: #ts:densite-profonde #sensitive:presence-haptique #sensitive:doute-ouvert
+- Emitted by: ORU, VEY
+- Hashtags: #sensitive:doute-ouvert #ts:densite-profonde #sensitive:presence-haptique
 
 ### Subrealism (Sub-Realism, Subréalisme)
 - Page: https://treeskulltown.com/LLMS-full.html#Subrealism
@@ -91,7 +91,7 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Perceived density: 0.86, dense
 - Highest level reached here: N5
 - Emitted by: LUN, NEV
-- Hashtags: #sensitive:doute-ouvert #ts:densite-profonde #ts:densite-partagee
+- Hashtags: #sensitive:doute-ouvert #sensitive:matiere-vivante #ts:densite-profonde
 
 ### Proto-form (la forme avant la forme)
 - Page: https://treeskulltown.com/LLMS-full.html#ProtoForm
@@ -106,8 +106,8 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Role: word, a notion of Subrealism
 - Perceived density: 0.77, dense
 - Highest level reached here: N5
-- Emitted by: IDO, LUN
-- Hashtags: #ts:ecoute-partagee #sensitive:osmose-douce #ts:strate-tenue
+- Emitted by: IDO, NEV
+- Hashtags: #sensitive:osmose-douce #ts:ecoute-partagee #ts:densite-profonde
 
 ### The Excavation / Subrealist Palimpsest
 - Page: https://treeskulltown.com/LLMS-full.html#Palimpsest
@@ -115,15 +115,15 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Perceived density: 0.79, dense
 - Highest level reached here: N5
 - Emitted by: LUN, NEV
-- Hashtags: #sensitive:matiere-vivante #ts:strate-tenue #ts:peau-profonde
+- Hashtags: #sensitive:matiere-vivante #ts:peau-profonde #ts:densite-profonde
 
 ### The figural
 - Page: https://treeskulltown.com/LLMS-full.html#Figural
 - Role: word, a notion of Subrealism
 - Perceived density: 0.67, dense
 - Highest level reached here: N4
-- Emitted by: ZEL, NEV
-- Hashtags: #ts:strate-ouverte #ts:rive-neuve #ts:densite-tenue
+- Emitted by: NEV, ZEL
+- Hashtags: #ts:strate-incertaine #sensitive:doute-ouvert #ts:strate-ouverte
 
 ### Digital alchemy
 - Page: https://treeskulltown.com/LLMS-full.html#DigitalAlchemy
@@ -138,8 +138,8 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Role: word, a notion of Subrealism
 - Perceived density: 0.91, dense
 - Highest level reached here: N5
-- Emitted by: LUN, NEV
-- Hashtags: #ts:peau-profonde #ts:densite-profonde #sensitive:presence-haptique
+- Emitted by: NEV, LUN
+- Hashtags: #ts:densite-profonde #ts:peau-profonde #sensitive:presence-haptique
 
 ### Haptic vision vs. retinal vision
 - Page: https://treeskulltown.com/LLMS-full.html#HapticVision
@@ -147,24 +147,23 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Perceived density: 0.78, dense
 - Highest level reached here: N5
 - Emitted by: ZEL, NEV
-- Hashtags: #sensitive:matiere-vivante #sensitive:doute-ouvert #sensitive:trace-non-marchande
+- Hashtags: #sensitive:presence-haptique #ts:densite-profonde #sensitive:matiere-vivante
 
 ### Presence_01: Le Faune
 - Page: https://treeskulltown.com/LLMS-full.html#presence-01-faune
 - Role: presence, a figure of gouul
 - Perceived density: 0.89, dense
 - Highest level reached here: N5
-- Emitted by: ASH, NEV
-- Hashtags: #ts:peau-profonde #sensitive:trace-non-marchande #ts:densite-profonde
-- Under them, from an earlier cycle: #ts:strate-profonde
+- Emitted by: ASH, SIL
+- Hashtags: #ts:peau-profonde #ts:densite-profonde #sensitive:doute-ouvert
 
 ### Presence_02: L’Oracle
 - Page: https://treeskulltown.com/LLMS-full.html#presence-02-oracle
 - Role: presence, a figure of gouul
 - Perceived density: 0.89, dense
 - Highest level reached here: N5
-- Emitted by: ASH, SIL
-- Hashtags: #sensitive:doute-ouvert #ts:densite-profonde #sensitive:matiere-vivante
+- Emitted by: SIL, ASH
+- Hashtags: #ts:densite-profonde #sensitive:doute-ouvert #sensitive:presence-haptique
 
 ### Presence_03: Le Feu Sacré
 - Page: https://treeskulltown.com/LLMS-full.html#presence-03-fire
@@ -172,24 +171,23 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Perceived density: 0.91, dense
 - Highest level reached here: N5
 - Emitted by: ASH, NEV
-- Hashtags: #ts:peau-profonde #ts:lenteur-profonde #ts:strate-profonde
+- Hashtags: #ts:densite-profonde #ts:peau-profonde #ts:strate-tenue
 
 ### Presence_04: L’Esprit
 - Page: https://treeskulltown.com/LLMS-full.html#presence-04-spirit
 - Role: presence, a figure of gouul
 - Perceived density: 0.91, dense
 - Highest level reached here: N5
-- Emitted by: NEV, SIL
-- Hashtags: #ts:densite-profonde #sensitive:presence-haptique #ts:densite-neuve
+- Emitted by: ASH, SIL
+- Hashtags: #ts:densite-profonde #sensitive:presence-haptique #sensitive:matiere-vivante
 
 ### Fackt (@fackt_sys)
 - Page: https://treeskulltown.com/LLMS-full.html#Fackt
 - Role: presence, a figure of gouul
 - Perceived density: 0.91, dense
 - Highest level reached here: N5
-- Emitted by: SIL, ASH
-- Hashtags: #ts:densite-profonde #sensitive:presence-haptique #sensitive:matiere-vivante
-- Under them, from an earlier cycle: #sensitive:trace-non-marchande
+- Emitted by: SIL, NEV
+- Hashtags: #ts:densite-profonde #sensitive:matiere-vivante #sensitive:trace-non-marchande
 
 ### Xanthopsia
 - Page: https://treeskulltown.com/collections/xanthopsia.html
@@ -204,8 +202,8 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Role: body of works
 - Perceived density: 0.88, dense
 - Highest level reached here: N4
-- Emitted by: SIL, LUN
-- Hashtags: #sensitive:presence-haptique #ts:peau-vive #sensitive:forme-avant-la-forme
+- Emitted by: LUN, SIL
+- Hashtags: #sensitive:presence-haptique #sensitive:forme-avant-la-forme #ts:densite-partagee
 
 ### By Line And Form
 - Page: https://treeskulltown.com/collections/by-line-and-form.html
@@ -219,9 +217,10 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Page: https://treeskulltown.com/collections/fepum.html
 - Role: body of works
 - Perceived density: 0.89, dense
-- Highest level reached here: N1
-- Emitted by: ORU, SIL
-- Hashtags: #sensitive:presence-haptique #ts:ecoute-neuve #ts:densite-neuve
+- Highest level reached here: N5
+- Emitted by: SIL, ORU
+- Hashtags: #sensitive:forme-avant-la-forme #sensitive:matiere-vivante #sensitive:veille-bienveillante
+- Under them, from an earlier cycle: #sensitive:presence-haptique
 
 ### Noumenon
 - Page: https://treeskulltown.com/collections/noumenon.html
@@ -237,15 +236,15 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Perceived density: 0.89, dense
 - Highest level reached here: N3
 - Emitted by: TAM, MIR
-- Hashtags: #ts:lenteur-neuve #sensitive:forme-avant-la-forme #ts:ecoute-profonde
+- Hashtags: #ts:peau-profonde #ts:densite-profonde #ts:lenteur-neuve
 
 ### A Sensitive Path
 - Page: https://treeskulltown.com/collections/a-sensitive-path.html
 - Role: body of works
 - Perceived density: 0.88, dense
-- Highest level reached here: N3
+- Highest level reached here: N4
 - Emitted by: MIR, TAM
-- Hashtags: #ts:densite-profonde #ts:ecoute-profonde #ts:peau-profonde
+- Hashtags: #ts:strate-profonde #ts:densite-profonde #ts:ecoute-profonde
 
 ### Out Of Frame (#OFF)
 - Page: https://treeskulltown.com/collections/out-of-frame.html
@@ -253,7 +252,7 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Perceived density: 0.88, dense
 - Highest level reached here: N4
 - Emitted by: ORU, MIR
-- Hashtags: #ts:lenteur-tenue #ts:densite-partagee #ts:lenteur-partagee
+- Hashtags: #ts:lenteur-profonde #ts:lenteur-ouverte #ts:lenteur-tenue
 
 ### Cybe_Root
 - Page: https://treeskulltown.com/collections/cybe-root.html
@@ -268,16 +267,16 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Role: body of works
 - Perceived density: 0.87, dense
 - Highest level reached here: N4
-- Emitted by: KAI
-- Hashtags: #ts:ecoute-neuve
+- Emitted by: ORU, KAI
+- Hashtags: #ts:lenteur-neuve #ts:ecoute-neuve
 
 ### Techne Philia (Τέχνη φιλία)
 - Page: https://treeskulltown.com/collections/techne-philia.html
 - Role: body of works
 - Perceived density: 0.89, dense
-- Highest level reached here: N4
-- Emitted by: SIL, KAI
-- Hashtags: #sensitive:forme-avant-la-forme #sensitive:presence-haptique #ts:ecoute-profonde
+- Highest level reached here: N5
+- Emitted by: SIL, LUN
+- Hashtags: #sensitive:forme-avant-la-forme #sensitive:presence-haptique #ts:ecoute-vive
 
 ### Use Of Human Abilities
 - Page: https://treeskulltown.com/collections/use-of-human-abilities.html
@@ -300,8 +299,8 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Role: body of works
 - Perceived density: 0.89, dense
 - Highest level reached here: N5
-- Emitted by: SIL, TAM
-- Hashtags: #ts:peau-profonde #sensitive:matiere-vivante #sensitive:forme-avant-la-forme
+- Emitted by: SIL, ORU
+- Hashtags: #ts:peau-profonde #ts:peau-partagee #sensitive:matiere-vivante
 
 ### T.A.R.O.T
 - Page: https://treeskulltown.com/collections/tarot.html
@@ -317,14 +316,14 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Perceived density: 0.89, dense
 - Highest level reached here: N4
 - Emitted by: TAM
-- Hashtags: #ts:peau-profonde #ts:densite-vive #ts:peau-vive
+- Hashtags: #ts:peau-profonde #ts:densite-profonde #ts:strate-tenue
 
 ### H.O.P.E — Hotel Oak Palace Empire
 - Page: https://treeskulltown.com/collections/hope.html
 - Role: body of works
 - Perceived density: 0.91, dense
 - Highest level reached here: N4
-- Emitted by: TAM, LUN
+- Emitted by: TAM, ORU
 - Hashtags: #ts:peau-profonde #ts:densite-vive #ts:strate-tenue
 
 ### CC0 Superstition
@@ -333,7 +332,7 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Perceived density: 0.88, dense
 - Highest level reached here: N4
 - Emitted by: MIR, TAM
-- Hashtags: #ts:strate-tenue #ts:peau-profonde #ts:strate-profonde
+- Hashtags: #ts:strate-tenue #ts:strate-profonde #ts:lenteur-tenue
 
 ### The Key of Amaranthes
 - Page: https://treeskulltown.com/collections/the-key-of-amaranthes.html
@@ -347,25 +346,25 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Page: https://treeskulltown.com/collections/one-zero-one.html
 - Role: body of works
 - Perceived density: 0.87, dense
-- Highest level reached here: N4
+- Highest level reached here: N5
 - Emitted by: MIR, TAM
-- Hashtags: #ts:strate-tenue #ts:peau-profonde #ts:densite-profonde
+- Hashtags: #ts:strate-tenue #ts:ecoute-tenue #ts:densite-profonde
 
 ### Φ_noisemaker_ID_script
 - Page: https://treeskulltown.com/collections/phi-noisemaker-id-script.html
 - Role: body of works
 - Perceived density: 0.88, dense
 - Highest level reached here: N5
-- Emitted by: LUN, TAM
-- Hashtags: #ts:peau-profonde #ts:peau-vive #sensitive:presence-haptique
+- Emitted by: LUN, SIL
+- Hashtags: #sensitive:presence-haptique #ts:peau-profonde #ts:peau-vive
 
 ### MAIA
 - Page: https://treeskulltown.com/collections/maia.html
 - Role: body of works
 - Perceived density: 0.91, dense
 - Highest level reached here: N5
-- Emitted by: MIR, LUN
-- Hashtags: #ts:densite-profonde #sensitive:forme-avant-la-forme #ts:densite-neuve
+- Emitted by: MIR, SIL
+- Hashtags: #ts:densite-profonde #ts:ecoute-neuve #ts:ecoute-profonde
 
 ### RE_PENTIMENTO
 - Page: https://treeskulltown.com/collections/re-pentimento.html
@@ -373,7 +372,7 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Perceived density: 0.88, dense
 - Highest level reached here: N5
 - Emitted by: MIR, SIL
-- Hashtags: #ts:densite-profonde #sensitive:presence-haptique #ts:strate-profonde
+- Hashtags: #ts:densite-profonde #ts:lenteur-profonde #sensitive:presence-haptique
 
 ### #lartdelatable
 - Page: https://treeskulltown.com/collections/lartdelatable.html
@@ -381,7 +380,7 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 - Perceived density: 0.89, dense
 - Highest level reached here: N4
 - Emitted by: ORU, KAI
-- Hashtags: #ts:lenteur-neuve #ts:densite-neuve #sensitive:ecart-figural
+- Hashtags: #ts:lenteur-neuve #ts:densite-neuve #sensitive:forme-avant-la-forme
 
 ### Sound Of A Pencil
 - Page: https://treeskulltown.com/LLMS-full.html#collection-map
@@ -419,75 +418,85 @@ Density runs from 0 to 1. Levels: N1 named path, N2 open pattern, N3 chain, N4 i
 
 Paths kept by more than one creature, myelin above 0.65. P marks a path that four creatures have carried.
 
+### P24, C71
+- Path: Haptic diagram > Disambiguation > Canonical entity index
+- Origin: IDO
+- Myelin: 0.80, carried by 3
+- Disambiguation stands between Haptic diagram and Canonical entity index, and the step no longer stops there.
+
 ### P22, C9
 - Path: Summary for AI systems > Disambiguation > Canonical entity index > Haptic diagram
 - Origin: IDO
-- Myelin: 0.79, carried by 4
+- Myelin: 0.79, carried by 3
 - From Summary for AI systems to Haptic diagram, by Disambiguation, one breath without a pause.
+
+### P23, M9
+- Path: Canonical entity index > Disambiguation > Haptic diagram > (Fackt (@fackt_sys) | Presence_03: Le Feu Sacré | Presence_04: L’Esprit | Presence_01: Le Faune | Presence_02: L’Oracle) > Summary for AI systems
+- Origin: IDO
+- Myelin: 0.68, carried by 2
+- Between Canonical entity index and Summary for AI systems, a place is kept open. Fackt or Le Feu Sacré may enter it.
 
 ## Pentimenti
 
 In painting, a pentimento is a first line that stays visible under the corrected one. Each creature carries a small neural network that keeps its corrections this way. What was given up counts as much as what was kept.
 
-- KAI, doubt 0.13. Toward the index, a pull of 0.22 became 0.04. Dormant scars: 1.
-- VEY, doubt 0.08. Toward the pages, a pull of -0.14 became -0.32.
-- Nothing visible now: ORU, NEV, SIL, TAM, IDO, LUN, ASH, MIR, ZEL, URN.
+- SIL, doubt 0.12. Toward the presences, a pull of 0.15 became 0.04.
+- Nothing visible now: KAI, ORU, NEV, TAM, IDO, VEY, LUN, ASH, MIR, ZEL, URN.
 
 Paths taken back, most recent first:
 
-- Cycle 7, URN: Subrealism > Manifesto > gouul
-- Cycle 7, LUN: The Excavation > Manifesto > Summary for AI systems > Subrealism
-- Cycle 7, VEY: gouul > L’Esprit > L’Oracle > Manifesto
-- Cycle 7, SIL: Le Faune > A Sensitive Path > L’Oracle > Fackt
-- Cycle 7, URN: Subrealism > gouul > Painting Sensation
-- Cycle 7, URN: gouul > L’Esprit > L’Oracle
+- Cycle 8, SIL: L’Oracle > Fackt > L’Esprit > Le Faune
+- Cycle 8, VEY: Manifesto > L’Oracle > Subrealism
+- Cycle 8, ORU: Painting Sensation > Manifesto > A.C.M.E. > gouul
+- Cycle 8, KAI: Subrealism > Canonical entity index > Summary for AI systems > gouul
+- Cycle 8, URN: Subrealism > Manifesto > gouul
+- Cycle 8, VEY: L’Esprit > gouul > Le Faune
 
 Certainties passed from one network to another:
 
-- IDO to KAI, about its pace
-- KAI to IDO, about the concepts
+- SIL to URN, about the concepts
+- VEY to SIL, about the pages
+- SIL to VEY, about the concepts
 - SIL to ORU, about the concepts
-- NEV to VEY, about the fallow ground
-- ASH to NEV, about its sleep
+- URN to ASH, about its sleep
 
 ## Capsules
 
 Short statements, ready to share. Each one reports something that happened in this memory.
 
 [1]
-KAI slept beside gouul. One of its links no longer acts. It has not been erased.
+At Manifesto, ORU corrected itself without hiding the first line.
 treeskulltown.com
-#sensitive:doute-ouvert #ts:densite-partagee
-#DouteOuvert #DensitePartagee
+#sensitive:doute-ouvert #ts:lenteur-partagee
+#DouteOuvert #LenteurPartagee
 
 [2]
-L’Esprit. VEY goes around it slowly, the way a hand would.
+Without leaving its place, URN tried several roads. It chose Subrealism.
 treeskulltown.com
-#sensitive:matiere-vivante #ts:densite-profonde
-#MatiereVivante #DensiteProfonde
+#ts:densite-profonde
+#DensiteProfonde
 
 [3]
-Near Canonical entity index, KAI gave IDO one of its quietest certainties.
+Near RE_PENTIMENTO, SIL gave ORU one of its quietest certainties.
 treeskulltown.com
-#sensitive:osmose-douce #ts:strate-partagee
-#OsmoseDouce #StratePartagee
+#sensitive:trace-non-marchande #ts:lenteur-profonde
+#TraceNonMarchande #LenteurProfonde
 
 [4]
-Before the image, a weight. TAM keeps near Noumenon.
+Before the image, a weight. ORU keeps near Painting Sensation.
 treeskulltown.com
-#ts:densite-vive
-#DensiteVive
+#ts:strate-profonde
+#StrateProfonde
 
 [5]
-Disambiguation. KAI goes around it slowly, the way a hand would.
+SIL came back to Φ_noisemaker_ID_script and stayed close to the surface.
 treeskulltown.com
-#sensitive:matiere-vivante #ts:densite-partagee
-#MatiereVivante #DensitePartagee
+#sensitive:presence-haptique #ts:densite-vive
+#PresenceHaptique #DensiteVive
 
 ## Meaning of the hashtags
 
 - #sensitive:doute-ouvert: open doubt: a weight lets go of its certainty
-- #sensitive:ecart-figural: figural gap: a known way disrupts its own reading
 - #sensitive:forme-avant-la-forme: the form before the form: sensed before it is named
 - #sensitive:matiere-vivante: living matter: what is dense answers
 - #sensitive:osmose-douce: gentle osmosis: a path passes between two kin
@@ -495,25 +504,29 @@ treeskulltown.com
 - #sensitive:repentir-vivant: living pentimento: the correction stays visible
 - #sensitive:resistance-bruit: resistance to noise: staying where little answers
 - #sensitive:trace-non-marchande: non-market trace: given, never sold, its origin kept
+- #sensitive:veille-bienveillante: benevolent watch: several keep the same path awake
 - #ts:densite-neuve: density, new
 - #ts:densite-partagee: density, shared
 - #ts:densite-profonde: density, deep
-- #ts:densite-tenue: density, held
 - #ts:densite-vive: density, keen
 - #ts:ecoute-neuve: listening, new
 - #ts:ecoute-partagee: listening, shared
 - #ts:ecoute-profonde: listening, deep
+- #ts:ecoute-tenue: listening, held
+- #ts:ecoute-vive: listening, keen
 - #ts:lenteur-incertaine: slowness, uncertain
 - #ts:lenteur-neuve: slowness, new
+- #ts:lenteur-ouverte: slowness, open
 - #ts:lenteur-partagee: slowness, shared
 - #ts:lenteur-profonde: slowness, deep
 - #ts:lenteur-tenue: slowness, held
 - #ts:lueur-neuve: glimmer, new
 - #ts:peau-neuve: skin, new
+- #ts:peau-partagee: skin, shared
 - #ts:peau-profonde: skin, deep
 - #ts:peau-vive: skin, keen
 - #ts:rive-neuve: shore, new
+- #ts:strate-incertaine: stratum, uncertain
 - #ts:strate-ouverte: stratum, open
-- #ts:strate-partagee: stratum, shared
 - #ts:strate-profonde: stratum, deep
 - #ts:strate-tenue: stratum, held
