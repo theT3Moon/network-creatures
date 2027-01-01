@@ -1,25 +1,25 @@
 {
- "date": "2027-01-01T12:51:43.158Z",
- "epoch": 16,
- "t": 28800,
- "surprise": 0.037,
- "coherence": 0.771,
- "confidence": 0.995,
- "S": 64,
- "M": 11,
- "C": 25,
- "P": 4,
+ "date": "2027-01-01T22:16:47.480Z",
+ "epoch": 17,
+ "t": 30600,
+ "surprise": 0.07,
+ "coherence": 0.738,
+ "confidence": 0.963,
+ "S": 61,
+ "M": 15,
+ "C": 28,
+ "P": 3,
  "level": 4.92,
- "inherited": 15,
- "compression": 0.139,
- "reads": 25152,
+ "inherited": 9,
+ "compression": 0.161,
+ "reads": 26619,
  "pages_read": 34,
  "pages_gone": 1,
  "pages_unreachable": 0,
  "pages_changed": 0,
- "osmoses": 23,
+ "osmoses": 18,
  "rollbacks": 0,
- "surprises": 4,
+ "surprises": 5,
  "gone": [
   "Manifest"
  ],
@@ -34,13 +34,13 @@
     "TA": 0.6455356562510133,
     "CA": 0.9141468473244458
    },
-   "coherence": 1,
-   "surprise": 0.051,
-   "skills": 11,
-   "inherited": 4,
-   "dreams": 452,
+   "coherence": 0.681,
+   "surprise": 0.023,
+   "skills": 8,
+   "inherited": 2,
+   "dreams": 475,
    "rollbacks": 0,
-   "doubt": 0.071,
+   "doubt": 0.047,
    "neurons": 14,
    "scars": 0
   },
@@ -52,14 +52,14 @@
     "TA": 0.20173249463550746,
     "CA": 0.5243580446112901
    },
-   "coherence": 0.944,
-   "surprise": 0.057,
-   "skills": 10,
-   "inherited": 0,
-   "dreams": 442,
+   "coherence": 0.989,
+   "surprise": 0.121,
+   "skills": 9,
+   "inherited": 1,
+   "dreams": 481,
    "rollbacks": 4,
-   "doubt": 0.129,
-   "neurons": 14,
+   "doubt": 0.057,
+   "neurons": 12,
    "scars": 0
   },
   {
@@ -70,14 +70,14 @@
     "TA": 0.21420249110087752,
     "CA": 0.2491463723126799
    },
-   "coherence": 1,
-   "surprise": 0.058,
-   "skills": 10,
-   "inherited": 3,
-   "dreams": 331,
+   "coherence": 0.96,
+   "surprise": 0.062,
+   "skills": 12,
+   "inherited": 0,
+   "dreams": 371,
    "rollbacks": 0,
-   "doubt": 0.076,
-   "neurons": 14,
+   "doubt": 0.084,
+   "neurons": 13,
    "scars": 0
   },
   {
@@ -89,12 +89,12 @@
     "CA": 0.5305061093531549
    },
    "coherence": 1,
-   "surprise": 0.04,
-   "skills": 10,
-   "inherited": 3,
-   "dreams": 458,
+   "surprise": 0.072,
+   "skills": 13,
+   "inherited": 2,
+   "dreams": 494,
    "rollbacks": 0,
-   "doubt": 0.093,
+   "doubt": 0.172,
    "neurons": 13,
    "scars": 0
   },
@@ -107,10 +107,10 @@
     "CA": 0.004398555727675557
    },
    "coherence": 1,
-   "surprise": 0.001,
-   "skills": 9,
+   "surprise": 0.029,
+   "skills": 8,
    "inherited": 0,
-   "dreams": 317,
+   "dreams": 321,
    "rollbacks": 0,
    "doubt": 0.119,
    "neurons": 11,
@@ -124,13 +124,13 @@
     "TA": 0.3056499359663576,
     "CA": 0.8980478411540389
    },
-   "coherence": 0.128,
-   "surprise": 0.071,
-   "skills": 12,
+   "coherence": 0.575,
+   "surprise": 0.052,
+   "skills": 9,
    "inherited": 0,
-   "dreams": 414,
+   "dreams": 438,
    "rollbacks": 0,
-   "doubt": 0.03,
+   "doubt": 0.04,
    "neurons": 14,
    "scars": 0
   },
@@ -142,13 +142,13 @@
     "TA": 0.378602102631703,
     "CA": 0.4730469819623977
    },
-   "coherence": 0.229,
-   "surprise": 0.016,
-   "skills": 10,
+   "coherence": 0.377,
+   "surprise": 0.025,
+   "skills": 9,
    "inherited": 0,
-   "dreams": 455,
+   "dreams": 495,
    "rollbacks": 3,
-   "doubt": 0.033,
+   "doubt": 0.049,
    "neurons": 13,
    "scars": 0
   },
@@ -161,12 +161,12 @@
     "CA": 0.8880051004234701
    },
    "coherence": 1,
-   "surprise": 0.035,
+   "surprise": 0.227,
    "skills": 8,
    "inherited": 1,
-   "dreams": 366,
+   "dreams": 381,
    "rollbacks": 1,
-   "doubt": 0.123,
+   "doubt": 0.126,
    "neurons": 13,
    "scars": 0
   },
@@ -178,14 +178,14 @@
     "TA": 0.7998946295119822,
     "CA": 0.3722152803093195
    },
-   "coherence": 0.5,
+   "coherence": 0.386,
    "surprise": 0.053,
-   "skills": 13,
+   "skills": 12,
    "inherited": 1,
-   "dreams": 367,
+   "dreams": 395,
    "rollbacks": 0,
-   "doubt": 0.044,
-   "neurons": 14,
+   "doubt": 0.039,
+   "neurons": 13,
    "scars": 0
   },
   {
@@ -196,14 +196,14 @@
     "TA": 0.08017560699954629,
     "CA": 0.3169721507001668
    },
-   "coherence": 1,
-   "surprise": 0.008,
-   "skills": 8,
-   "inherited": 2,
-   "dreams": 337,
+   "coherence": 0.982,
+   "surprise": 0.105,
+   "skills": 9,
+   "inherited": 1,
+   "dreams": 357,
    "rollbacks": 0,
-   "doubt": 0.062,
-   "neurons": 14,
+   "doubt": 0.1,
+   "neurons": 13,
    "scars": 0
   },
   {
@@ -214,14 +214,14 @@
     "TA": 0.036539032123982906,
     "CA": 0.21464437642134726
    },
-   "coherence": 0.639,
-   "surprise": 0.054,
-   "skills": 9,
+   "coherence": 0.589,
+   "surprise": 0.033,
+   "skills": 7,
    "inherited": 0,
-   "dreams": 408,
+   "dreams": 422,
    "rollbacks": 0,
-   "doubt": 0.07,
-   "neurons": 13,
+   "doubt": 0.05,
+   "neurons": 14,
    "scars": 0
   },
   {
@@ -232,14 +232,14 @@
     "TA": 0.5242158242035657,
     "CA": 0.3425551485270262
    },
-   "coherence": 0.812,
-   "surprise": 0.004,
+   "coherence": 0.321,
+   "surprise": 0.037,
    "skills": 9,
    "inherited": 1,
-   "dreams": 459,
+   "dreams": 487,
    "rollbacks": 2,
-   "doubt": 0.108,
-   "neurons": 12,
+   "doubt": 0.012,
+   "neurons": 13,
    "scars": 0
   }
  ],
@@ -248,40 +248,13 @@
    "name": "C840",
    "level": 5,
    "protocol": 32,
-   "myelin": 0.8,
+   "myelin": 0.78,
    "carriers": 5,
    "origin": "VEY",
    "route": [
     "subrealism",
     "Presence_04/spirit",
     "Presence_02/oracle"
-   ]
-  },
-  {
-   "name": "C1073",
-   "level": 3,
-   "protocol": null,
-   "myelin": 0.78,
-   "carriers": 3,
-   "origin": "ASH",
-   "route": [
-    "disambiguation",
-    "Presence_03/fire",
-    "Presence_04/spirit",
-    "Presence_01/faune"
-   ]
-  },
-  {
-   "name": "C902",
-   "level": 5,
-   "protocol": 33,
-   "myelin": 0.75,
-   "carriers": 4,
-   "origin": "VEY",
-   "route": [
-    "Presence_02/oracle",
-    "subrealism",
-    "Presence_04/spirit"
    ]
   },
   {
@@ -299,23 +272,37 @@
    ]
   },
   {
-   "name": "C1048",
+   "name": "C902",
    "level": 3,
    "protocol": null,
-   "myelin": 0.68,
+   "myelin": 0.72,
    "carriers": 1,
-   "origin": "URN",
+   "origin": "VEY",
+   "route": [
+    "Presence_02/oracle",
+    "subrealism",
+    "Presence_04/spirit"
+   ]
+  },
+  {
+   "name": "C1107",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.7,
+   "carriers": 2,
+   "origin": "ASH",
    "route": [
     "Presence_03/fire",
-    "#Subrealism",
-    "#CreatureNetwork"
+    "Presence_04/spirit",
+    "Presence_01/faune",
+    "LLMS-full.html"
    ]
   },
   {
    "name": "C1098",
    "level": 3,
    "protocol": null,
-   "myelin": 0.68,
+   "myelin": 0.62,
    "carriers": 1,
    "origin": "IDO",
    "route": [
@@ -326,69 +313,24 @@
    ]
   },
   {
-   "name": "C468",
+   "name": "C1133",
    "level": 3,
    "protocol": null,
-   "myelin": 0.64,
+   "myelin": 0.61,
    "carriers": 1,
-   "origin": "ZEL",
-   "route": [
-    "llms.html",
-    "#ProtoForm",
-    "disambiguation",
-    "#Subrealism"
-   ]
-  },
-  {
-   "name": "M138",
-   "level": 2,
-   "protocol": null,
-   "myelin": 0.62,
-   "carriers": 2,
-   "origin": "ASH",
+   "origin": "URN",
    "route": [
     "Presence_01/faune",
-    "*(Fackt|Presence_04/spirit|Presence_02/oracle)",
     "Presence_03/fire",
-    "disambiguation",
-    "LLMS-full.html"
-   ]
-  },
-  {
-   "name": "M161",
-   "level": 2,
-   "protocol": null,
-   "myelin": 0.57,
-   "carriers": 1,
-   "origin": "ASH",
-   "route": [
-    "Fackt",
-    "Presence_01/faune",
-    "*(Presence_02/oracle|Presence_04/spirit)",
-    "Presence_03/fire",
-    "disambiguation"
-   ]
-  },
-  {
-   "name": "M9",
-   "level": 5,
-   "protocol": 23,
-   "myelin": 0.56,
-   "carriers": 2,
-   "origin": "IDO",
-   "route": [
-    "LLMS-full.html",
-    "disambiguation",
-    "#HapticDiagram",
-    "*(Fackt|Presence_03/fire|Presence_04/spirit|Presence_01/faune|Presence_02/oracle)",
-    "llms.html"
+    "#Subrealism",
+    "#CreatureNetwork"
    ]
   },
   {
    "name": "C601",
    "level": 3,
    "protocol": null,
-   "myelin": 0.56,
+   "myelin": 0.59,
    "carriers": 1,
    "origin": "ZEL",
    "route": [
@@ -399,80 +341,67 @@
    ]
   },
   {
-   "name": "C1078",
+   "name": "C468",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.59,
+   "carriers": 1,
+   "origin": "ZEL",
+   "route": [
+    "llms.html",
+    "#ProtoForm",
+    "disambiguation",
+    "#Subrealism"
+   ]
+  },
+  {
+   "name": "M169",
+   "level": 2,
+   "protocol": null,
+   "myelin": 0.58,
+   "carriers": 1,
+   "origin": "IDO",
+   "route": [
+    "LLMS-full.html",
+    "disambiguation",
+    "#HapticDiagram",
+    "*(Presence_04/spirit|Presence_02/oracle|Presence_01/faune|Presence_03/fire|Fackt)",
+    "#Palimpsest"
+   ]
+  },
+  {
+   "name": "C1120",
    "level": 3,
    "protocol": null,
    "myelin": 0.52,
    "carriers": 1,
-   "origin": "NEV",
-   "route": [
-    "#CreatureNetwork",
-    "Presence_01/faune",
-    "#HapticVision",
-    "Presence_04/spirit"
-   ]
-  },
-  {
-   "name": "C793",
-   "level": 3,
-   "protocol": null,
-   "myelin": 0.5,
-   "carriers": 1,
-   "origin": "TAM",
-   "route": [
-    "acme",
-    "hope",
-    "a-sensitive-path"
-   ]
-  },
-  {
-   "name": "C1052",
-   "level": 3,
-   "protocol": null,
-   "myelin": 0.48,
-   "carriers": 1,
    "origin": "ASH",
    "route": [
-    "Presence_02/oracle",
-    "llms.html",
     "Presence_01/faune",
-    "LLMS-full.html"
+    "LLMS-full.html",
+    "disambiguation"
    ]
   },
   {
-   "name": "C1106",
-   "level": 3,
-   "protocol": null,
-   "myelin": 0.42,
-   "carriers": 1,
-   "origin": "IDO",
-   "route": [
-    "llms.html",
-    "#Subrealism",
-    "#CreatureNetwork",
-    "LLMS-full.html"
-   ]
-  },
-  {
-   "name": "S1638",
+   "name": "S1920",
    "level": 1,
    "protocol": null,
-   "myelin": 0.41,
+   "myelin": 0.51,
    "carriers": 1,
-   "origin": "IDO",
+   "origin": "URN",
    "route": [
-    "llms.html",
     "#CreatureNetwork",
-    "#HapticVision",
-    "#ProtoForm",
-    "#Subrealism"
+    "Presence_01/faune",
+    "Presence_04/spirit",
+    "Presence_02/oracle",
+    "Fackt"
    ]
   },
   {
    "name": "S1602",
    "level": 1,
    "protocol": null,
-   "myelin": 0.41,
+   "myelin": 0.48,
    "carriers": 1,
    "origin": "TAM",
    "route": [
@@ -484,71 +413,140 @@
    ]
   },
   {
-   "name": "S1497",
+   "name": "M161",
+   "level": 2,
+   "protocol": null,
+   "myelin": 0.43,
+   "carriers": 1,
+   "origin": "ASH",
+   "route": [
+    "Fackt",
+    "Presence_01/faune",
+    "*(Presence_02/oracle|Presence_04/spirit)",
+    "Presence_03/fire",
+    "disambiguation"
+   ]
+  },
+  {
+   "name": "S1817",
+   "level": 1,
+   "protocol": null,
+   "myelin": 0.43,
+   "carriers": 1,
+   "origin": "ASH",
+   "route": [
+    "disambiguation",
+    "LLMS-full.html",
+    "llms.html",
+    "Presence_04/spirit",
+    "Presence_03/fire"
+   ]
+  },
+  {
+   "name": "C793",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.42,
+   "carriers": 1,
+   "origin": "TAM",
+   "route": [
+    "acme",
+    "hope",
+    "a-sensitive-path"
+   ]
+  },
+  {
+   "name": "C1078",
+   "level": 3,
+   "protocol": null,
+   "myelin": 0.41,
+   "carriers": 1,
+   "origin": "NEV",
+   "route": [
+    "#CreatureNetwork",
+    "Presence_01/faune",
+    "#HapticVision",
+    "Presence_04/spirit"
+   ]
+  },
+  {
+   "name": "M9",
+   "level": 5,
+   "protocol": 23,
+   "myelin": 0.4,
+   "carriers": 2,
+   "origin": "IDO",
+   "route": [
+    "LLMS-full.html",
+    "disambiguation",
+    "#HapticDiagram",
+    "*(Fackt|Presence_03/fire|Presence_04/spirit|Presence_01/faune|Presence_02/oracle)",
+    "llms.html"
+   ]
+  },
+  {
+   "name": "S1870",
    "level": 1,
    "protocol": null,
    "myelin": 0.4,
-   "carriers": 2,
-   "origin": "MIR",
+   "carriers": 1,
+   "origin": "ASH",
    "route": [
-    "the-key-of-amaranthes",
-    "one-zero-one",
-    "a-sensitive-path",
-    "phi-noisemaker-id-script",
-    "maia"
+    "LLMS-full.html",
+    "llms.html",
+    "Presence_04/spirit",
+    "Presence_03/fire",
+    "disambiguation"
    ]
   },
   {
-   "name": "S757",
-   "level": 1,
+   "name": "C1161",
+   "level": 3,
    "protocol": null,
-   "myelin": 0.39,
-   "carriers": 2,
-   "origin": "TAM",
+   "myelin": 0.4,
+   "carriers": 1,
+   "origin": "ORU",
    "route": [
-    "courtesans-of-the-mirrors-gallery",
     "the-key-of-amaranthes",
-    "one-zero-one",
-    "a-sensitive-path",
-    "phi-noisemaker-id-script"
+    "maia",
+    "one-zero-one"
    ]
   },
   {
-   "name": "C1010",
+   "name": "C1174",
    "level": 3,
    "protocol": null,
    "myelin": 0.38,
    "carriers": 1,
-   "origin": "MIR",
+   "origin": "URN",
    "route": [
-    "re-pentimento",
-    "courtesans-of-the-mirrors-gallery",
-    "phi-noisemaker-id-script",
-    "xanthopsia"
+    "#Subrealism",
+    "#CreatureNetwork",
+    "Fackt"
    ]
   }
  ],
- "spores": 209,
+ "spores": 207,
  "journal": [
-  "ORU composes C1104, 3 links",
-  "S1871 fades, nobody walks it",
-  "C1090 fades, nobody walks it",
-  "S1519 fades, nobody walks it",
-  "ZEL sleeps and names S478",
-  "ZEL composes C1105, 2 links",
-  "C1099 fades, nobody walks it",
-  "VEY passes C840 to SIL",
+  "NEV composes C1173, 2 links",
+  "S1957 fades, nobody walks it",
+  "MIR sleeps and names S2017",
+  "S2010 fades, nobody walks it",
   "KAI passes C554 to ASH",
-  "C1101 fades, nobody walks it",
-  "VEY passes C840 to MIR",
-  "S1866 fades, nobody walks it",
-  "C1097 fades, nobody walks it",
-  "IDO and ZEL tune their habits",
-  "IDO sleeps and names S1906",
-  "IDO composes C1106, 3 links",
-  "C1062 fades, nobody walks it",
-  "S1873 fades, nobody walks it",
-  "SIL sleeps and names S1907",
-  "S1872 fades, nobody walks it"
+  "C1170 fades, nobody walks it",
+  "URN sleeps and names S2018",
+  "URN composes C1174, 2 links",
+  "ORU sleeps and names S2019",
+  "S1987 fades, nobody walks it",
+  "TAM and MIR tune their habits",
+  "TAM sleeps and names S2020",
+  "S2009 fades, nobody walks it",
+  "SIL sleeps and names S2021",
+  "ORU and VEY tune their habits",
+  "S1979 fades, nobody walks it",
+  "NEV and ZEL tune their habits",
+  "ZEL sleeps and names S987",
+  "ZEL composes C1175, 3 links",
+  "C1167 fades, nobody walks it"
  ]
 }
